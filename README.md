@@ -1,2 +1,7 @@
 # Dashboard
-Dynamic web pages publishing.
+
+Универсальный репозиторий для будущих проектов и веб-панелей.
+
+Прежний сайт тренировок перенесён в приватный репозиторий [`Ramazzzzan/training-dashboard`](https://github.com/Ramazzzzan/training-dashboard) и публикуется через Cloudflare с защитой Access. Здесь больше нет его исходных HTML/JS-файлов.
+
+> Настройка публикации GitHub Pages управляется отдельно в GitHub Settings → Pages. При необходимости отключи старую публикацию, выбрав **Source: None** (если эта опция доступна) или удалив соответствующую конфигурацию.
